@@ -1,10 +1,12 @@
 {
   "java.configuration.updateBuildConfiguration": "automatic",
+  "java.autobuild.enabled": true,
   "java.import.maven.enabled": true,
   "java.project.sourcePaths": [
     "backend/src/main/java"
   ],
   "maven.projects": [
     "backend/pom.xml"
-  ]
+  ],
+  "java.compile.nullAnalysis.mode": "automatic"
 }

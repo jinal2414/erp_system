@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-MppwdCbfApi<org.bisag-mppwd-cbf-api>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "org.bisag.metadata.MppwdCbfApi",
+            "projectName": "org.bisag-mppwd-cbf-api",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
